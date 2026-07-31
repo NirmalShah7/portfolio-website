@@ -82,7 +82,7 @@ If you found this useful:
 
 ## 🤝 Connect
 
-- LinkedIn: https://www.linkedin.com/in/red1-for-hek/
+- LinkedIn: https://www.linkedin.com/in/nirmal-shah-4b238031a?utm_source=share_via&utm_content=profile&utm_medium=member_android
 
 ---
 
